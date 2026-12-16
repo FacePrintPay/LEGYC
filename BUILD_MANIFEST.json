@@ -1,0 +1,11 @@
+{
+  "node": "LEGYC",
+  "repo": "FacePrintPay/LEGYC",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/LEGYC_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 17,
+  "ts": "2026-12-16T12:58:17Z"
+}
