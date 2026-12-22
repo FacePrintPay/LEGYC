@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/LEGYC",
+  "stack": [
+    ".html(6)",
+    ".yml(4)",
+    ".md(3)",
+    ".json(3)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `FacePrintPay/LEGYC` \u2022 License: `Apache-2.0",
+  "file_count": 29,
+  "gh_pages_url": "https://faceprintpay.github.io/LEGYC/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/downloads/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/legyc-airecords/README.md",
+    "recovered://ALL-FILES/internal_storage/Download/files (2)/mnt/user-data/outputs/c25-sovereign-hub/projects/legyc-airecords/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/LEGYC/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/LEGYC/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/LEGYC/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/LEGYC/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/LEGYC/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-agent-api/projects/legyc-airecords/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/constellation25-mono/sovereign-gtp/src/VideoCourts/LEGyC_LAW.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/constellation25-mono/videocourts/LEGyC_LAW.md"
+  ],
+  "synced_at": "2026-12-21T21:24:06.721188"
+}
