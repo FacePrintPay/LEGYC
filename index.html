@@ -1,102 +1,31 @@
-<div id='c25-bar' style='background:#090d16;border-bottom:1px solid #1e293b;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:13px'><strong>C25 // LEGYC (LAYER_3_PORTALS_CANVAS)</strong><span><a href='https://github.io?node=LEGYC&repo=FacePrintPay/LEGYC' target='_blank' style='background:#7c3aed;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>Obsidian WebView &nearr;</a> <a href='https://github.io?node=LEGYC&repo=FacePrintPay/LEGYC' target='_blank' style='background:#0d9488;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>System Graph &nearr;</a> <a href='index.html'>Home</a> | <a href='canvas.html'>Canvas</a> | <a href='sponsorship.html'>Sponsor</a></span></div>
-<!DOCTYPE html><html><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaTHos Virtual Platform Documentation</title>
-    <!-- Tailwind CSS with production optimization -->
-    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2316a34a'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head><body class="bg-gray-50">
-<main class="max-w-4xl mx-auto p-6">
-<div class="flex justify-between items-center border-b border-white/15 pb-4 mb-6">
-<h1 class="text-2xl font-bold">LEGYC</h1>
-<button onclick="m.style.display='flex';q.focus()" class="px-3 py-1.5 rounded bg-white/10 border border-white/20 text-xs">AI Prompt</button>
-</div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">vercel.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;version&quot;: 2,
-  &quot;buildCommand&quot;: &quot;&quot;,
-  &quot;outputDirectory&quot;: &quot;.&quot;,
-  &quot;cleanUrls&quot;: true,
-  &quot;trailingSlash&quot;: false
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/blueprint.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Blueprint for legyc
-
-Project:
-- legyc
-- AI OS runtime
-
-Primary agents:
-1. Security controls
-2. Memory orchestration
-3. Tool routing
-4. Governed execution
-
-Operational loop:
-Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat
-
-Governance:
-- sandbox risky shell actions
-- require human approval for high-risk operations
-- keep memory, logs, and state audited
-- validate every tool invocation
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/manifest.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;project&quot;: &quot;legyc&quot;,
-  &quot;tagline&quot;: &quot;AI OS runtime&quot;,
-  &quot;ai_os&quot;: true,
-  &quot;layers&quot;: {
-    &quot;ui&quot;: [&quot;TypeScript&quot;, &quot;HTML&quot;, &quot;CSS&quot;],
-    &quot;orchestration&quot;: [&quot;Python&quot;, &quot;Agent loops&quot;, &quot;Memory&quot;, &quot;Model routing&quot;],
-    &quot;system_engine&quot;: [&quot;C++&quot;, &quot;Rust&quot;, &quot;Vector DB&quot;, &quot;LLM runtime&quot;],
-    &quot;kernel_core&quot;: [&quot;C&quot;, &quot;Assembly&quot;, &quot;HAL&quot;, &quot;MMU&quot;]
-  },
-  &quot;agents&quot;: [
-    &quot;Security controls&quot;,
-    &quot;Memory orchestration&quot;,
-    &quot;Tool routing&quot;,
-    &quot;Governed execution&quot;
-  ]
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">prompts/aios_core.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Prompt Layer for legyc
-
-Operational directive:
-- Reason before action
-- Validate tool output
-- Maintain human approval for risky operations
-- Prefer modular solutions
-- Preserve memory and context integrity
-- Keep all state changes auditable
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">scripts/aios_bootstrap.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env bash
-set -euo pipefail
-
-echo &quot;AI OS bootstrap initiated for legyc&quot;
-echo &quot;Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat&quot;
-</pre></div></main>
-<div id="m" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-<div class="w-full max-w-xl rounded-xl border border-white/20 bg-slate-950 p-4 flex flex-col gap-3 max-h-[80vh]">
-<div class="flex justify-between items-center border-b border-white/10 pb-2">
-<span class="font-bold text-sm">LEGYC // AI Prompt</span>
-<button onclick="m.style.display='none'" class="text-xs px-2 py-1 border border-white/20 rounded">X</button>
-</div>
-<div id="log" class="overflow-y-auto text-xs space-y-2 min-h-[150px] opacity-90"><div>Prompt ready. Search codebase or ask about functions:</div></div>
-<div class="flex gap-2">
-<input id="q" autofocus onkeydown="if(event.key==='Enter')ask()" placeholder="Ask LEGYC..." class="flex-1 bg-black border border-white/20 rounded px-3 py-2 text-sm">
-<button onclick="ask()" class="bg-white text-black font-bold px-4 py-2 rounded text-sm">Send</button>
-</div></div></div>
-<script id="db" type="application/json">[{"path": "vercel.json", "content": "{\n  \"version\": 2,\n  \"buildCommand\": \"\",\n  \"outputDirectory\": \".\",\n  \"cleanUrls\": true,\n  \"trailingSlash\": false\n}\n"}, {"path": ".aios/blueprint.md", "content": "# AI OS Blueprint for legyc\n\nProject:\n- legyc\n- AI OS runtime\n\nPrimary agents:\n1. Security controls\n2. Memory orchestration\n3. Tool routing\n4. Governed execution\n\nOperational loop:\nPlan -> Reason -> Tool -> Validate -> Repeat\n\nGovernance:\n- sandbox risky shell actions\n- require human approval for high-risk operations\n- keep memory, logs, and state audited\n- validate every tool invocation\n"}, {"path": ".aios/manifest.json", "content": "{\n  \"project\": \"legyc\",\n  \"tagline\": \"AI OS runtime\",\n  \"ai_os\": true,\n  \"layers\": {\n    \"ui\": [\"TypeScript\", \"HTML\", \"CSS\"],\n    \"orchestration\": [\"Python\", \"Agent loops\", \"Memory\", \"Model routing\"],\n    \"system_engine\": [\"C++\", \"Rust\", \"Vector DB\", \"LLM runtime\"],\n    \"kernel_core\": [\"C\", \"Assembly\", \"HAL\", \"MMU\"]\n  },\n  \"agents\": [\n    \"Security controls\",\n    \"Memory orchestration\",\n    \"Tool routing\",\n    \"Governed execution\"\n  ]\n}\n"}, {"path": "prompts/aios_core.md", "content": "# AI OS Prompt Layer for legyc\n\nOperational directive:\n- Reason before action\n- Validate tool output\n- Maintain human approval for risky operations\n- Prefer modular solutions\n- Preserve memory and context integrity\n- Keep all state changes auditable\n"}, {"path": "scripts/aios_bootstrap.sh", "content": "#!/usr/bin/env bash\nset -euo pipefail\n\necho \"AI OS bootstrap initiated for legyc\"\necho \"Plan -> Reason -> Tool -> Validate -> Repeat\"\n"}]</script>
-<script>
-const DB=JSON.parse(db.textContent);q.focus();
-function ask(){const v=q.value.trim();if(!v)return;q.value='';log.innerHTML+=`<div class="p-2 bg-white/10 rounded"><b>You:</b> ${v}</div>`;const h=DB.filter(f=>f.path.toLowerCase().includes(v.toLowerCase())||f.content.toLowerCase().includes(v.toLowerCase()));log.innerHTML+=`<div class="p-2 bg-white/5 rounded whitespace-pre-wrap">${h.length?h.slice(0,2).map(x=>x.path+':\n'+x.content.slice(0,400)).join('\n\n'):'Files: '+DB.map(x=>x.path).join(', ')}</div>`;log.scrollTop=log.scrollHeight;}
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>LEGYC | Constellation-25</title><style>:root{--bg:#060a12;--card:#0d1526;--border:#1e2d4a;--accent:#38bdf8;--gold:#fbbf24;--ok:#22c55e;--text:#f1f5f9;--muted:#94a3b8}body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);margin:0;padding:1.2rem}.wrap{max-width:1050px;margin:0 auto}.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.1rem;margin-bottom:1rem}table{width:100%;border-collapse:collapse;font-size:.82rem}th,td{text-align:left;padding:.45rem;border-bottom:1px solid var(--border)}th{color:var(--gold)}code,pre{background:#04070d;color:var(--accent);padding:.2rem .4rem;border-radius:4px}pre{display:block;padding:.8rem;white-space:pre-wrap;color:#cbd5e1}</style></head><body><div class="wrap"><div class="card"><h1>LEGYC</h1><p>LEGYC — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 1 verified DB capabilities and 30 tracked modules with RPA + NLP build automation.</p></div><div class="card"><h3>Verified API Capabilities (1)</h3><table><thead><tr><th>Domain</th><th>Method</th><th>Endpoint</th><th>Source</th></tr></thead><tbody><tr><td><code>infra_devops</code></td><td><code>GET</code></td><td><code>/api/health</code></td><td><code>app.py</code></td></tr></tbody></table></div><div class="card"><h3>Tracked Modules (30)</h3><pre>.aios/blueprint.md
+.aios/manifest.json
+.github/workflows/ci.yml
+.github/workflows/deploy.yml
+.github/workflows/faceprintpay-deploy.yml
+.github/workflows/pages.yml
+BUILD_MANIFEST.json
+Dockerfile
+LICENSE
+README.md
+SHA256SUMS
+__pycache__/app.cpython-314.pyc
+app.js
+app.py
+c25-total-recall-manifest.json
+canvas.html
+docs/aios/index.html
+docs/index.html
+entrypoint_chain.sh
+index.html
+notebooks/LEGYC_aios.ipynb
+prompts/aios_core.md
+public/index.html
+run_edge.sh
+schema.sql
+schema/aios_state.sql
+scripts/aios_bootstrap.sh
+sponsorship.html
+styles.css
+vercel.json</pre></div></div></body></html>
